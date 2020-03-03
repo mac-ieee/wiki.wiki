@@ -1,8 +1,12 @@
 # Welcome
 
+## Administration
+* [[ New Member Document | New Member Document ]] 
+* Points of Contact
+
 ## Roles
 ### Main Branch
-* [[Branch Chair | Branch Chair]]
+* [[ Branch Chair | Branch Chair]]
 * Branch Vice Chair
 * Branch Webmaster 
 * Treasurer
@@ -18,3 +22,13 @@
 * EMBS Chapter Chair
 * EMBS Chapter Vice Chair
 * EMBS Chapter Secretary
+
+## Events
+
+## Processes
+
+## Workshops
+
+## Engineering
+
+## Miscellaneous 
