@@ -1,7 +1,7 @@
 # Welcome
 
 ## Administration
-* [[ New Member Document | New Member Document ]] 
+* [[ Member Onboarding | Member Onboarding ]] 
 * Points of Contact
 
 ## Roles
