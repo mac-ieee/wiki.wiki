@@ -2,7 +2,7 @@
 
 ## Roles
 ### Main Branch
-* Branch Chair
+* [[Branch Chair | Branch Chair]]
 * Branch Vice Chair
 * Branch Webmaster 
 * Treasurer
