@@ -1,12 +1,9 @@
-# IEEESB McMaster Wiki
-
-
-## Administration
+# Administration
 * [[ Member Onboarding | Member Onboarding ]] 
 * [[ Points of Contact | Points of Contact ]]
 
 
-## Committees
+# Committees
 * [[ Soldering Station | Soldering Station ]]
 * [[ PCB Mill & Soldering Oven | PCB Mill & Soldering Oven ]]
 * [[ McNaughton Centre | McNaughton Centre ]]
@@ -15,7 +12,7 @@
 * [[ Website | Website ]]
 * [[ Inventory | Inventory ]]
 
-## Roles
+# Roles
 ### Main Branch
 * [[ Branch Chair | Branch Chair ]]
 * [[ Branch Vice Chair | Branch Vice Chair ]]
@@ -40,7 +37,7 @@
 
 
 
-## Non-Technical Events
+# Non-Technical Events
 * [[ ECE BBQ | ECE BBQ ]]
 * [[ IEEE Day | IEEE Day ]]
 * [[ May at Mac | May at Mac ]]
@@ -51,11 +48,11 @@
 * [[ Executive Meetings | Executive Meetings ]]
 
 
-## Processes
+# Processes
 * [[ Booking Rooms | Booking Rooms ]]
 * [[ Planning Workshops | Planning Workshops ]]
 
-## Technical Workshops and Events
+# Technical Workshops and Events
 ### Chapter Chapter
 * [[ Intro to Raspberry Pi | Intro to Raspberry Pi ]]
 * [[ Advanced Raspberry Pi | Advanced Raspberry Pi ]]
@@ -65,9 +62,9 @@
 * [[ MRI Lab Tour | MRI Lab Tour ]]
 * [[ Bio-Feedback | Bio-Feedback ]]
 
-## Engineering
+# Engineering
 * [[ PCB Mill | PCB Mill ]]
 * [[ Github | Github ]]
 * [[ Google Analytics | Google Analytics ]]
 
-## Miscellaneous 
+# Miscellaneous 
