@@ -4,10 +4,12 @@
 * [[ Member Onboarding | Member Onboarding ]] 
 * [[ Points of Contact | Points of Contact ]]
 
+
 ## Roles
 ### Main Branch
-* [[ Branch Chair | Branch Chair]]
+* [[ Branch Chair | Branch Chair ]]
 * [[ Branch Vice Chair | Branch Vice Chair ]]
+* [[ Branch Secretary | Branch Secretary ]]
 * [[ Branch Webmaster | Branch Webmaster ]] 
 * [[ Treasurer | Treasurer ]]
 * [[ Public Relations (Internal) | Public Relations (Internal) ]]
@@ -23,11 +25,25 @@
 * [[ EMBS Chapter Vice Chair | EMBS Chapter Vice Chair ]]
 * [[ EMBS Chapter Secretary | EMBS Chapter Secretary ]]
 
-## Events
+
+## Non-Technical Events
+* [[ ECE BBQ | ECE BBQ ]]
+* [[ IEEE Day | IEEE Day ]]
+* [[ May at Mac | May at Mac ]]
+* [[ Info Session | Info Session ]]
+* [[ Annual General Meeting - Hamilton | Annual General Meeting - Hamilton ]]
+* [[ Elections | Elections ]]
+* [[ General Meetings | General Meetings ]]
+* [[ Executive Meetings | Executive Meetings ]]
+
 
 ## Processes
+* [[ Booking Rooms | Booking Rooms ]]
+* [[ Planning Workshops | Planning Workshops ]]
 
-## Workshops
+## Technical Workshops and Events
+### Chapter Chapter
+
 
 ## Engineering
 
