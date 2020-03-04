@@ -1,9 +1,19 @@
-# Welcome
+# IEEESB McMaster Wiki
+
 
 ## Administration
 * [[ Member Onboarding | Member Onboarding ]] 
 * [[ Points of Contact | Points of Contact ]]
 
+
+## Committees
+* [[ Soldering Station | Soldering Station ]]
+* [[ PCB Mill & Soldering Oven | PCB Mill & Soldering Oven ]]
+* [[ McNaughton Centre | McNaughton Centre ]]
+* [[ Public Relations | Public Relations ]]
+* [[ Sponsorship | Sponsorship ]]
+* [[ Website | Website ]]
+* [[ Inventory | Inventory ]]
 
 ## Roles
 ### Main Branch
@@ -25,6 +35,10 @@
 * [[ EMBS Chapter Vice Chair | EMBS Chapter Vice Chair ]]
 * [[ EMBS Chapter Secretary | EMBS Chapter Secretary ]]
 
+### PES Chapter
+* [[ PES Coordinator | PES Coordinator ]]
+
+
 
 ## Non-Technical Events
 * [[ ECE BBQ | ECE BBQ ]]
@@ -43,8 +57,17 @@
 
 ## Technical Workshops and Events
 ### Chapter Chapter
+* [[ Intro to Raspberry Pi | Intro to Raspberry Pi ]]
+* [[ Advanced Raspberry Pi | Advanced Raspberry Pi ]]
+* [[ PCB Soldering | PCB Soldering ]]
 
+### EMBS Chapter
+* [[ MRI Lab Tour | MRI Lab Tour ]]
+* [[ Bio-Feedback | Bio-Feedback ]]
 
 ## Engineering
+* [[ PCB Mill | PCB Mill ]]
+* [[ Github | Github ]]
+* [[ Google Analytics | Google Analytics ]]
 
 ## Miscellaneous 
