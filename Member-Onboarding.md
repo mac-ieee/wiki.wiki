@@ -20,8 +20,7 @@ After having fulfilled the criteria, you can request to have access to the IEEE 
 
 # Rules
 We are an easy-going group, and everyone is allowed to take on as much as they would like, however we do have a set of rules that no member should violate, and every member should reinforce.
-Safety first 
-
+*Safety first 
 * Attending your office hours  
 * No lending out equipment (with the exception of capstone) 
 * Clean up after yourself 
