@@ -1,8 +1,8 @@
 # Table of Contents
 * [**Introduction**](#Introduction)
-* [**Requirements for a Member**](#Requirements for a Member)
+* [**Requirements for a Member**](#Requirements-for-a-Member)
 * [**Rules**](#Rules)
-* [**Office Hour Duties**](#Office Hour Duties)
+* [**Office Hour Duties**](#Office-Hour-Duties)
 * [**Committees**](#Committees)
 * [**Chapters**](#Chapters)
 
