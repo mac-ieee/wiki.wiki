@@ -69,5 +69,5 @@ For a more in-depth look at committees, please refer to the committee document.
 # Teams
 * Make sure to have notifications turned on for messages posted in the announcements channel
 * Turn on notifications for any other channels that you’re interested in   
-![](https://imgur.com/ltnoUlE)
+![](https://i.imgur.com/ltnoUlE.png)
  
