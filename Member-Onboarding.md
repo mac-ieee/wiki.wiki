@@ -1,10 +1,10 @@
 # Table of Contents
-* **Introduction**
-* **Requirements for a Member**
-* **Rules**
-* **Office Hour Duties**
-* **Committees**
-* **Chapters**
+* [**Introduction**](#Introduction)
+* [**Requirements for a Member**](#Requirements for a Member)
+* [**Rules**](#Rules)
+* [**Office Hour Duties**](#Office Hour Duties)
+* [**Committees**](#Committees)
+* [**Chapters**](#Chapters)
 
 # Introduction 
 Hey there! This document is meant for new members and to give the necessary information to quickly understand what is expected of a member.
