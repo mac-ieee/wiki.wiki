@@ -31,6 +31,7 @@ We are an easy-going group, and everyone is allowed to take on as much as they w
 The following are a list of things you can expect to handle when doing office hours. The description below should be sufficient, however follow any links for more in-depth information.
 * Payment for an event or workshop 
   * Please refer to relevant posts on Teams for instructions 
+  * Example: `Attendees may be stopping by to pay for the event starting today. If you're in the office please fill in the spreadsheet to keep track of payees. There can only be a max of 20 student attendees so please take note of how many people have paid.`
 * Digi-key Pickup 
   * Instructions for accepting payments and pick-up procedure are outlined in a file on the front table. 
   * Note: payments for Digi-key orders are only in cash and e-transfer, do not accept debit or credit. 
