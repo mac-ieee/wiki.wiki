@@ -12,6 +12,12 @@
 * [[ Website | Website ]]
 * [[ Inventory | Inventory ]]
 
+# Chapters & Branch
+* [[ Main Branch | Main Branch ]]
+* [[ Computer Chapter | Computer Chapter ]]
+* [[ EMBS Chapter | EMBS Chapter ]]
+* [[ PES Chapter | PES Chapter ]]
+
 # Roles
 ### Main Branch
 * [[ Branch Chair | Branch Chair ]]
