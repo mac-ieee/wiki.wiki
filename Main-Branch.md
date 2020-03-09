@@ -11,4 +11,4 @@
 * [[ Public Relations (External) | Public Relations (External) ]]
 
 # Ongoing Projects
-* Identity & Purpose
+* [[ Identity & Purpose | Identity & Purpose ]]
