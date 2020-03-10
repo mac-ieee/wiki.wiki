@@ -12,3 +12,14 @@ Work to achieve the Computer Chapter's objectives and goals for the year.
 - Work closely with Chapter Chair to delegate work and keep track of members.
      * Also handle Chapter Chair's responsibilities during their absence.
 - Attend all general Branch meetings, Chapter meetings, Branch Executive meetings.
+
+
+### 2019-2020
+* Initiated AMD-Sponsored Advanced R-Pi workshop
+  * Heading Software Dev team 
+* Handing off Begginer Pi Workshop to 1st/2nd years
+* Planning of workshops with Chair 
+  * Heartboard PCB
+  * Christmas Tree PCB
+  * Begginer Pi x2
+  * Advanced Pi
