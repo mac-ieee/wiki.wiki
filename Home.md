@@ -24,6 +24,7 @@
 * [[ Branch Vice Chair | Branch Vice Chair ]]
 * [[ Branch Secretary | Branch Secretary ]]
 * [[ Branch Webmaster | Branch Webmaster ]] 
+* [[ Branch Mentor | Branch Mentor ]]
 * [[ Treasurer | Treasurer ]]
 * [[ Public Relations (Internal) | Public Relations (Internal) ]]
 * [[ Public Relations (External) | Public Relations (External) ]]
