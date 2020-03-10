@@ -1,8 +1,8 @@
 
-# Role:
+# Role
 Work to achieve the Computer Chapter's objectives and goals for the year.
 
-# Responsibilities:
+# Responsibilities
 
 - Actively engage and recruit Computer Chapter general members.
      * Encourage general members to contribute to chapter activities.
