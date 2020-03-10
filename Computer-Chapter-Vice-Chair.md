@@ -1,0 +1,10 @@
+# Responsibilities:
+
+- Actively engage and recruit Computer Chapter general members.
+     * Encourage general members to contribute to chapter activities.
+- Organize and run Computer Chapter workshops. (i.e. Intro to Raspberry Pi, Heartboard)
+     * Manage logistics such as participant registration, room bookings, inventory...etc.
+     * Manage and train volunteers.
+- Work closely with Chapter Chair to delegate work and keep track of members.
+     * Also handle Chapter Chair's responsibilities during their absence.
+- Attend all general Branch meetings, Chapter meetings, Branch Executive meetings.
