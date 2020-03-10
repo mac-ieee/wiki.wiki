@@ -1,6 +1,7 @@
 # Roll
-Organise meeting minutes
+Organise meeting minutes and foresee the plans of the Chapter
 # Responsibilities
-* Create a word document that lists all the tasks to be done by the chapter and the results of the completed tasks
+* Participate in the active development of workshops
+* Create word documents that lists all the tasks to be done by the chapter and the results of the completed tasks
 * This list will mostly revolve around what the Chair and other EXEC members say.
 * If you think something is not clear or is lacking detail, always ask questions to fill in those gaps 
