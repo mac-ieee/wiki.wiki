@@ -63,7 +63,8 @@
 ### Chapter Chapter
 * [[ Intro to Raspberry Pi | Intro to Raspberry Pi ]]
 * [[ Advanced Raspberry Pi | Advanced Raspberry Pi ]]
-* [[ PCB Soldering | PCB Soldering ]]
+* [[ Heartboard | Heartboard ]]
+* [[ Christmas Tree | Christmas Tree ]]
 
 ### EMBS Chapter
 * [[ MRI Lab Tour | MRI Lab Tour ]]
