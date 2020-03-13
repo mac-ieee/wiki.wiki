@@ -1,5 +1,7 @@
 # Administration
 * [[ Member Onboarding | Member Onboarding ]] 
+* [[ Exec Onboarding | Exec Onboarding ]]
+* [[ How to use the Wiki | How to use the Wiki ]]
 * [[ Points of Contact | Points of Contact ]]
 
 
