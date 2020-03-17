@@ -17,9 +17,9 @@ Work to achieve the Computer Chapter's objectives and goals for the year.
 ### 2019-2020
 * Initiated AMD-Sponsored Advanced R-Pi workshop
   * Heading Software Dev team 
-* Handing off Begginer Pi Workshop to 1st/2nd years
+* Handing off Beginner Pi Workshop to 1st/2nd years
 * Planning of workshops with Chair 
   * Heartboard PCB
   * Christmas Tree PCB
-  * Begginer Pi x2
+  * Beginner Pi x2
   * Advanced Pi
