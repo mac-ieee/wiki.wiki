@@ -63,7 +63,7 @@
 
 # Technical Workshops and Events
 ### Chapter Chapter
-* [[ Intro to Raspberry Pi | Intro to Raspberry Pi ]]
+* [[ [Intro to Raspberry Pi](https://github.com/mac-ieee/Intro-to-Raspberry-Pi) | Intro to Raspberry Pi ]]
 * [[ Advanced Raspberry Pi | Advanced Raspberry Pi ]]
 * [[ Heartboard | Heartboard ]]
 * [[ Christmas Tree | Christmas Tree ]]
