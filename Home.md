@@ -64,9 +64,9 @@
 # Technical Workshops and Events
 ### Chapter Chapter
 * [Intro to Raspberry Pi](https://github.com/mac-ieee/Intro-to-Raspberry-Pi)
-* [[ Advanced Raspberry Pi | Advanced Raspberry Pi ]]
+* [Advanced Raspberry Pi](https://github.com/mac-ieee/PiCar)
 * [[ Heartboard | Heartboard ]]
-* [[ Christmas Tree | Christmas Tree ]]
+* [Christmas Tree](https://github.com/LiamOSM/ChristmasTreePCB)
 
 ### EMBS Chapter
 * [[ MRI Lab Tour | MRI Lab Tour ]]
