@@ -72,6 +72,10 @@
 * [[ MRI Lab Tour | MRI Lab Tour ]]
 * [[ Bio-Feedback | Bio-Feedback ]]
 
+### PES Chapter
+* [[ Power Industry Q&A Night | Power Industry Q&A Night ]]
+* [[ G&W Electronics Power Tour | G&W Electronics Power Tour ]]
+  
 # Engineering
 * [[ PCB Mill | PCB Mill ]]
 * [[ Github | Github ]]
