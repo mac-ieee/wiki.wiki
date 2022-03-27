@@ -4,6 +4,7 @@ Work to achieve the Computer Chapter's objectives and goals for the year.
 
 # Responsibilities
 
+- Assist the Chair in their responsibilities
 - Actively engage and recruit Computer Chapter general members.
      * Encourage general members to contribute to chapter activities.
 - Organize and run Computer Chapter workshops. (i.e. Intro to Raspberry Pi, Heartboard)
@@ -14,12 +15,11 @@ Work to achieve the Computer Chapter's objectives and goals for the year.
 - Attend all general Branch meetings, Chapter meetings, Branch Executive meetings.
 
 
-### 2019-2020
-* Initiated AMD-Sponsored Advanced R-Pi workshop
-  * Heading Software Dev team 
-* Handing off Beginner Pi Workshop to 1st/2nd years
-* Planning of workshops with Chair 
-  * Heartboard PCB
-  * Christmas Tree PCB
-  * Beginner Pi x2
-  * Advanced Pi
+### 2021-2022
+* Ran Christmas Tree PCB Workshop and HeartBoard workshops
+  * Organized kits and instructions
+* Started working on advanced RPi workshop
+* Started wiki ieee.mcmaster.info
+* Planning of workshops with Vice Chairs
+  * Bluetooth speaker (handed off to PES a bit)
+  * Keypad
