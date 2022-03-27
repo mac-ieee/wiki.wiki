@@ -8,4 +8,5 @@ Organise meeting minutes and foresee the plans of the Chapter
   * This list will mostly revolve around what the Chair and other EXEC members say.
   * If you think something is not clear or is lacking detail, always ask questions to fill in those gaps 
 * Record what is asked by the Chair such as attendance, meeting minutes, and status of workshops.
-* Attend all general Branch meetings, Chapter meetings, Branch Executive meetings.
+* Required: Attend all general Chapter meetings and chapter exec meetings.
+* Suggested: Attend General meetings and Branch Executive meetings.
