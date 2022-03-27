@@ -11,14 +11,11 @@ Support the computer chapter members while working to achieve the Computer Chapt
      * Manage logistics such as participant registration, room bookings, inventory...etc.
      * Manage and train volunteers.
 
-### 2019-2020
-* Initiated Christmas Tree PCB Workshop
-  * Designed and tested the PCB
-  * Wrote the software and flashed the boards
-* Initiated AMD-Sponsored Advanced R-Pi workshop
-  * Handled hardware design (custom PCB)
+### 2021-2022
+* Ran Christmas Tree PCB Workshop and HeartBoard workshops
+  * Organized kits and instructions
+* Started working on advanced RPi workshop
+* Started wiki ieee.mcmaster.info
 * Planning of workshops with Vice Chairs
-  * Heartboard PCB
-  * Christmas Tree PCB
-  * Beginner Pi x2
-  * Advanced Pi
+  * Bluetooth speaker (handed off to PES a bit)
+  * Keypad
