@@ -15,7 +15,9 @@ Support the computer chapter members while working to achieve the Computer Chapt
 * Ran Christmas Tree PCB Workshop and HeartBoard workshops
   * Organized kits and instructions
 * Started working on advanced RPi workshop
-* Started wiki ieee.mcmaster.info
+* Started wiki: [http://ieeemcmaster.info/](http://ieeemcmaster.info/)
+  * Login for new users: email: your Mcmaster email, password: mcmaster123
+  * Wiki contains information for future execs to use such as past workshops, research done, and active projects
 * Planning of workshops with Vice Chairs
   * Bluetooth speaker (handed off to PES a bit)
   * Keypad
