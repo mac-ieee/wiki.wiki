@@ -12,5 +12,5 @@ Assistant Professor, Department of Electrical and Computer Engineering<br>
 ITB A217<br>
 905-525-9140 x 27784<br>
 jennifer.bauman@mcmaster.ca
-#FAQ
+# FAQ
 
