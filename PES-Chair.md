@@ -7,10 +7,10 @@ Goal
 2.	Holding more interesting events and workshops related to Power and Energy
 # Contacts
 ## Chapter Advisor
-Dr. Jennifer Bauman
-Assistant Professor, Department of Electrical and Computer Engineering
-ITB A217
-905-525-9140 x 27784
+Dr. Jennifer Bauman<br>
+Assistant Professor, Department of Electrical and Computer Engineering<br>
+ITB A217<br>
+905-525-9140 x 27784<br>
 jennifer.bauman@mcmaster.ca
 #FAQ
 
