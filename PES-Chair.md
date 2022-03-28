@@ -1,3 +1,4 @@
+# Role
 A PES coordinator encourages students to engage in Power and Energy sector of engineering by holding Power Industry Q&A Night and organizing tours to Power electronics manufacturer. 
 
 Goal
