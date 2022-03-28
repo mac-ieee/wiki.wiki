@@ -5,7 +5,8 @@ A PES chair encourages students to engage in Power and Energy sector of engineer
 2. To hold events and workshops related to Power and Energy that would engage with the interests of the student body and provide learning experiences
 3. To provide chapter members a social network to connect with fellow members and develop together
 # Responsibilities
-
+## IEEE Duties
+To comply with the IEEE Student Branch operations, each chapter must have at least 5 members and log at least 2 technical events per school year. 
 # Contacts
 ## Chapter Advisor
 > Dr. Jennifer Bauman<br>
