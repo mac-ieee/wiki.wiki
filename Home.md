@@ -42,7 +42,7 @@
 * [[ EMBS Chapter Secretary | EMBS Chapter Secretary ]]
 
 ### PES Chapter
-* [[ PES Chair | PES Chair ]]
+* [[ PES Chapter Chair | PES Chapter Chair ]]
 * [[ PES Chapter Vice Chair | PES Chapter Vice Chair ]]
 * [[ PES Chapter Secretary | PES Chapter Secretary ]]
 
