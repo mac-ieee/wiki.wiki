@@ -2,7 +2,7 @@
 A PES chair encourages students to engage in Power and Energy sector of engineering by engaging with the interests of the chapter regarding the bulk electrical system and power electronics, holding Power Industry Q&A Nights, and organizing events with the industry. 
 ## Goal
 1. To encourage students to join the PES Chapter
-2. To hold events and workshops related to Power and Energy that would engage with the interests of the student body and provide learning experiences
+2. To plan and hold events and workshops related to Power and Energy that would engage with the interests of the student body and provide learning experiences
 3. To provide chapter members a social network to connect with fellow members and develop together
 # Responsibilities
 ## Leadership
