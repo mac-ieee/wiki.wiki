@@ -1,6 +1,9 @@
 # Role
 A PES Secretary works with the PES Chair and PES Vice Chair and assists with administrative tasks such as taking meeting minutes and event logging.
 ## Goal
+1. To encourage students to join the PES Chapter
+2. To plan and hold events and workshops related to Power and Energy
+3. To assist the chapter by keeping up with schedules and plans
 # Responsibilities
 ## Organization
 Organization is a vital aspect of being a part of a productive executive team for the PES Chapter. To help keep schedules, plans, and tasks in order requires a level of organization as well as effective communication to ensure that the chapter stays on track and fulfills its duties in a timely manner.
