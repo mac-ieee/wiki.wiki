@@ -43,6 +43,8 @@
 
 ### PES Chapter
 * [[ PES Chair | PES Chair ]]
+* [[ PES Chapter Vice Chair | PES Chapter Vice Chair ]]
+* [[ PES Chapter Secretary | PES Chapter Secretary ]]
 
 
 
